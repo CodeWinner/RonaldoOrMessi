@@ -1,0 +1,362 @@
+{
+  "vi-lobby": {
+    "text": "Chào mừng đến trận siêu kinh điển! Gõ bảy để theo Ronaldo, gõ mười để theo Messi!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-lobby.mp3",
+    "duration": 6.51932
+  },
+  "vi-kickoff": {
+    "text": "Ba! Hai! Một! Bóng lăn!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-kickoff.mp3",
+    "duration": 5.507143
+  },
+  "vi-goal-R": {
+    "text": "Vàoooo! Ronaldo ghi bàn!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-goal-R.mp3",
+    "duration": 3.43102
+  },
+  "vi-goal-M": {
+    "text": "Vàoooo! Messi ghi bàn!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-goal-M.mp3",
+    "duration": 3.609909
+  },
+  "vi-equalizer": {
+    "text": "Gỡ hòa rồi! Trận đấu lại cân bằng!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-equalizer.mp3",
+    "duration": 3.928934
+  },
+  "vi-stoppage": {
+    "text": "Ba mươi giây cuối cùng! Lực đẩy tăng gấp rưỡi!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-stoppage.mp3",
+    "duration": 4.565442
+  },
+  "vi-fulltime": {
+    "text": "Hết giờ!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-fulltime.mp3",
+    "duration": 1.650907
+  },
+  "vi-shootout": {
+    "text": "Hòa rồi! Bước vào loạt luân lưu! Thả tim thật nhanh!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-shootout.mp3",
+    "duration": 5.441814
+  },
+  "vi-win-R": {
+    "text": "Chiến thắng thuộc về phe Ronaldo!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-win-R.mp3",
+    "duration": 2.881474
+  },
+  "vi-win-M": {
+    "text": "Chiến thắng thuộc về phe Messi!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-win-M.mp3",
+    "duration": 2.740635
+  },
+  "vi-draw": {
+    "text": "Trận đấu khép lại với tỉ số hòa!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-draw.mp3",
+    "duration": 2.901973
+  },
+  "vi-gift1": {
+    "text": "Cú sút xa!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-gift1.mp3",
+    "duration": 1.878866
+  },
+  "vi-gift2": {
+    "text": "Đá phạt cong tuyệt đẹp!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-gift2.mp3",
+    "duration": 2.280204
+  },
+  "vi-gift3": {
+    "text": "Siêu phẩm! Không thể tin nổi!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-gift3.mp3",
+    "duration": 3.702018
+  },
+  "vi-gift4": {
+    "text": "Hiệp đấu vàng! Lực đẩy nhân đôi!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-gift4.mp3",
+    "duration": 3.763401
+  },
+  "vi-follow": {
+    "text": "Cảm ơn bạn đã theo dõi!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-follow.mp3",
+    "duration": 2.447188
+  },
+  "vi-join-R": {
+    "text": "Thêm một fan Ronaldo!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-join-R.mp3",
+    "duration": 2.599683
+  },
+  "vi-join-M": {
+    "text": "Thêm một fan Messi!",
+    "lang": "vi",
+    "role": "voice",
+    "source": "vi-VN-NamMinhNeural neural voice (edge-tts), processed locally",
+    "file": "vi-join-M.mp3",
+    "duration": 2.398299
+  },
+  "en-lobby": {
+    "text": "Welcome to the derby of the century! Type seven for Ronaldo, type ten for Messi!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-lobby.mp3",
+    "duration": 6.281542
+  },
+  "en-kickoff": {
+    "text": "Three! Two! One! Kick off!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-kickoff.mp3",
+    "duration": 5.57161
+  },
+  "en-goal-R": {
+    "text": "Goooal! Ronaldo scores!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-goal-R.mp3",
+    "duration": 3.584785
+  },
+  "en-goal-M": {
+    "text": "Goooal! Messi scores!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-goal-M.mp3",
+    "duration": 3.389388
+  },
+  "en-equalizer": {
+    "text": "The equaliser! We are level again!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-equalizer.mp3",
+    "duration": 3.905079
+  },
+  "en-stoppage": {
+    "text": "Last thirty seconds! Power times one and a half!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-stoppage.mp3",
+    "duration": 4.770771
+  },
+  "en-fulltime": {
+    "text": "Full time!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-fulltime.mp3",
+    "duration": 1.830635
+  },
+  "en-shootout": {
+    "text": "All square! It goes to penalties! Tap those hearts!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-shootout.mp3",
+    "duration": 5.728594
+  },
+  "en-win-R": {
+    "text": "Victory goes to team Ronaldo!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-win-R.mp3",
+    "duration": 2.84322
+  },
+  "en-win-M": {
+    "text": "Victory goes to team Messi!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-win-M.mp3",
+    "duration": 2.589138
+  },
+  "en-draw": {
+    "text": "It ends all square!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-draw.mp3",
+    "duration": 2.246122
+  },
+  "en-gift1": {
+    "text": "Long shot!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-gift1.mp3",
+    "duration": 1.886916
+  },
+  "en-gift2": {
+    "text": "What a curler!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-gift2.mp3",
+    "duration": 1.973039
+  },
+  "en-gift3": {
+    "text": "A screamer! Unbelievable!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-gift3.mp3",
+    "duration": 3.527687
+  },
+  "en-gift4": {
+    "text": "Golden time! Double power!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-gift4.mp3",
+    "duration": 3.677574
+  },
+  "en-follow": {
+    "text": "Thanks for the follow!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-follow.mp3",
+    "duration": 1.965601
+  },
+  "en-join-R": {
+    "text": "Another Ronaldo fan!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-join-R.mp3",
+    "duration": 2.343311
+  },
+  "en-join-M": {
+    "text": "Another Messi fan!",
+    "lang": "en",
+    "role": "voice",
+    "source": "en-GB-RyanNeural neural voice (edge-tts), processed locally",
+    "file": "en-join-M.mp3",
+    "duration": 2.217324
+  },
+  "whistle": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "whistle.wav",
+    "duration": 3.279955
+  },
+  "whistle-long": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "whistle-long.wav",
+    "duration": 2.6
+  },
+  "kick": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "kick.wav",
+    "duration": 0.25
+  },
+  "net": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "net.wav",
+    "duration": 0.9
+  },
+  "roar": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "roar.wav",
+    "duration": 4.5
+  },
+  "sparkle": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "sparkle.wav",
+    "duration": 1.399977
+  },
+  "golden": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "golden.wav",
+    "duration": 2.4
+  },
+  "drum": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "drum.wav",
+    "duration": 2.4
+  },
+  "fanfare": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "fanfare.wav",
+    "duration": 4.2
+  },
+  "pop": {
+    "role": "effect",
+    "source": "Original procedural sound design",
+    "file": "pop.wav",
+    "duration": 0.12
+  },
+  "music": {
+    "role": "bed",
+    "source": "Original procedural stadium anthem loop (128 BPM, A minor)",
+    "file": "music.wav",
+    "duration": 15.0
+  },
+  "crowd": {
+    "role": "bed",
+    "source": "Procedural stadium crowd: formant murmur, chants, claps, far drum",
+    "file": "crowd.wav",
+    "duration": 40.0
+  }
+}

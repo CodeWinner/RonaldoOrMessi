@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1430"><title>GOAT Derby LIVE · Ronaldo vs Messi</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="shell">
+<aside class="controls">
+ <header><div class="brand">⚽ <span>GOAT DERBY<span class="live-tag">LIVE</span></span></div><p id="tagline" data-i18n="tagline"></p></header>
+ <div class="lang" role="group" aria-label="Language"><span data-i18n="ui.language"></span><button id="langVi" data-lang="vi">🇻🇳 Tiếng Việt</button><button id="langEn" data-lang="en">🇬🇧 English</button></div>
+ <div class="status"><span id="connectionDot"></span><strong id="connection" data-i18n="ui.status"></strong><small id="build">v1.0.0</small></div>
+ <section><h2 data-i18n="ui.control"></h2>
+  <div class="tabs"><button class="active" id="demoTab" data-i18n="ui.demoTab"></button><button id="liveTab" data-i18n="ui.liveTab"></button></div>
+  <div id="liveForm" hidden><label for="username" data-i18n="ui.username"></label><div class="input-row"><input id="username" placeholder="@username" autocomplete="off"><button id="connect" data-i18n="ui.connect"></button></div><p class="muted" data-i18n="ui.keyNote"></p></div>
+  <div id="liveInfo" class="muted"></div>
+  <div class="metrics"><div><b id="fansR">0</b><span>RONALDO</span></div><div><b id="scoreLine">0–0</b><span id="phaseLabel"></span></div><div><b id="fansM">0</b><span>MESSI</span></div></div>
+  <div class="button-row"><button class="primary" id="pause" data-i18n="ui.pause"></button><button id="next" data-i18n="ui.next"></button></div>
+  <label class="switch"><input type="checkbox" id="auto" checked> <span data-i18n="ui.auto"></span></label>
+  <label for="duration"><span data-i18n="ui.duration"></span> <em id="durationLabel">120</em></label><input type="range" id="duration" min="60" max="300" step="10" value="120">
+ </section>
+ <section id="simulator"><h2 data-i18n="ui.try"></h2>
+  <button id="add" class="wide" data-i18n="ui.addFans"></button>
+  <label for="person" data-i18n="ui.person"></label><select id="person"></select>
+  <div class="gift-grid"><button data-coins="1"><span>⚽</span>1<small data-i18n="ui.g1"></small></button><button data-coins="10"><span>🌀</span>10<small data-i18n="ui.g2"></small></button><button data-coins="99"><span>💥</span>99<small data-i18n="ui.g3"></small></button><button data-coins="299"><span>✨</span>299<small data-i18n="ui.g4"></small></button></div>
+  <div class="button-row"><button id="follow" data-i18n="ui.follow"></button><button id="like" data-i18n="ui.likes"></button></div>
+  <div class="button-row"><button id="say7" class="team-r">7</button><button id="say10" class="team-m">10</button><button id="sayGo">vào!</button></div>
+  <div class="input-row"><input id="chat" data-i18n-ph="ui.chatPh" aria-label="chat"><button id="send" data-i18n="ui.send"></button></div>
+ </section>
+ <section><h2 data-i18n="ui.broadcast"></h2>
+  <div class="button-row"><button id="sound" data-i18n="ui.sound"></button><button id="broadcast" data-i18n="ui.view"></button></div>
+  <label class="switch"><input type="checkbox" id="speech" checked> <span data-i18n="ui.speech"></span></label>
+  <button id="previewVoice" class="wide" data-i18n="ui.preview"></button>
+  <p id="audioStatus" class="muted" aria-live="polite"></p>
+  <label for="musicVolume" data-i18n="ui.music"></label><input id="musicVolume" type="range" min="0" max="100" value="55">
+  <label for="crowdVolume" data-i18n="ui.crowd"></label><input id="crowdVolume" type="range" min="0" max="100" value="65">
+  <label for="effectsVolume" data-i18n="ui.effects"></label><input id="effectsVolume" type="range" min="0" max="100" value="60">
+  <label for="volume" data-i18n="ui.master"></label><input type="range" id="volume" min="0" max="100" value="60">
+  <button id="hall" class="wide" data-i18n="ui.hall"></button>
+ </section>
+ <section class="rules"><h2 data-i18n="ui.rules"></h2><p data-i18n-html="ui.rule1"></p><p data-i18n-html="ui.rule2"></p><p data-i18n-html="ui.rule3"></p></section>
+ <section><h2 data-i18n="ui.log"></h2><div id="log" aria-live="polite"></div></section>
+ <footer>GOAT DERBY LIVE · VERSION 1.0.0<br>Original cartoon characters · no official photos or logos</footer>
+</aside>
+<div class="stage-area">
+ <div class="stage-top"><span><i></i> <b id="stageMode">DEMO</b></span><span>RONALDO 7 · MESSI 10</span><button id="fullscreen" aria-label="Full screen">⛶</button></div>
+ <div class="stage-wrap"><canvas id="game" width="720" height="1280" aria-label="GOAT Derby: Ronaldo vs Messi fan battle"></canvas><button id="exitBroadcast" data-i18n="ui.exitBroadcast"></button></div>
+ <div class="stage-bottom"><span>⚽ GOAT DERBY</span><span id="phaseLabel2"></span></div>
+</div>
+</main>
+<div id="toast" role="status"></div>
+<dialog id="hallDialog"><button id="closeHall" class="close" aria-label="Close">×</button><h2 data-i18n="ui.hallTitle"></h2><div id="tallyLine"></div><div id="hallList"></div><button id="resetTally" data-i18n="ui.resetTally"></button></dialog>
+<script type="module" src="app.mjs"></script></body></html>
